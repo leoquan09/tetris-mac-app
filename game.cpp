@@ -45,6 +45,9 @@ int main() {
         gameOver = true;
     }
 
+    const char* appDir = GetApplicationDirectory();
+    ChangeDirectory(TextFormat("%s../Resources", appDir));
+
     SetConfigFlags(FLAG_WINDOW_HIGHDPI);
     InitWindow(SCREEN_WIDTH + 200, SCREEN_HEIGHT, "tetris");
     SetTargetFPS(60);
