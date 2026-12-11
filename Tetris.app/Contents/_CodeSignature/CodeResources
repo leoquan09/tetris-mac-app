@@ -12,6 +12,10 @@
 		<data>
 		yGVAxgEicmKAOHyOu5yZfbbvteE=
 		</data>
+		<key>Resources/icon.icns</key>
+		<data>
+		ZiS4XVhfKJii1qMZyWRHnOE1k+w=
+		</data>
 		<key>Resources/tiny5duo.ttf</key>
 		<data>
 		VdzwQn/76fq9TL8TPCOHJplSS9I=
@@ -31,6 +35,13 @@
 			<key>hash2</key>
 			<data>
 			SVZ0CGAICeJRR+kiWsTzf0EOLfRadQaWxFAnUx+2Xxs=
+			</data>
+		</dict>
+		<key>Resources/icon.icns</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			HD7TqHBhpjmq8lWdYpjwQobBL4w2LyIdoBlSfuVcDoA=
 			</data>
 		</dict>
 		<key>Resources/tiny5duo.ttf</key>
